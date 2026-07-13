@@ -4,7 +4,7 @@ A machine learning system that predicts whether a candidate is likely to be mark
 
 ## 🔗 Live App
 
-[Streamlit App URL — replace with your deployed link](#)
+[https://talent-match-ml-sqtqzp3r5fddirkvifsl2p.streamlit.app/](#)
 
 ## 📋 Overview
 
